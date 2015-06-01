@@ -1,8 +1,4 @@
 
-How to Deploy AWS Driver
-==============================
-
-
 Step 1: Prepare An AWS Accout
 ---
 
